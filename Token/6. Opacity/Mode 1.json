@@ -1,0 +1,42 @@
+{
+  "opacityDimmed": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "OPACITY"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Opacity.opacity30}"
+  },
+  "opacityDisabled": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "OPACITY"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Opacity.opacity50}"
+  },
+  "opacityOverlay": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "OPACITY"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Opacity.opacity50}"
+  },
+  "opacityFull": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "OPACITY"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Opacity.opacity100}"
+  }
+}

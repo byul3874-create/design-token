@@ -1,0 +1,62 @@
+{
+  "borderWidthNone": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Border Width.(borderWidthUnit)*0}"
+  },
+  "borderWidthSm": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Border Width.(borderWidthUnit)*0․5}"
+  },
+  "borderWidthMd": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Border Width.(borderWidthUnit)*1}"
+  },
+  "borderWidthLg": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Border Width.(borderWidthUnit)*2}"
+  },
+  "borderWidth2Xl": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Border Width.(borderWidthUnit)*4}"
+  },
+  "borderWidthXl": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ],
+      "com.figma.hiddenFromPublishing": false
+    },
+    "$type": "number",
+    "$value": "{_Border Width.(borderWidthUnit)*3}"
+  }
+}
